@@ -24,13 +24,7 @@ const COSTO = {
   mano_obra_h:  6.00,                // S/ 6 por hora
 };
 
-// ── REGLAS COMERCIALES ───────────────
-const PRECIO = {
-  margen_minimo: 2.0,   // × costo total (no se muestra al cliente)
-  min_mini:      3.00,  // ≤20g
-  min_medio:     4.00,  // 21-80g (llaveros medianos)
-  min_grande:   15.00,  // >80g (figuras grandes)
-};
+
 
 // ── ESTADO ───────────────────────────
 let S = {
